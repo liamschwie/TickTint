@@ -1,9 +1,11 @@
 Package: com.liamschwie.ticktint
 Name: TickTint
-Version: 1.1.4
-Architecture: iphoneos-arm64
-Description: Change WhatsApp delivered and read check colors.
-Maintainer: Liam
-Author: Liam
+Version: 1.1.5
+Architecture: iphoneos-arm
+Description: Changes the WhatsApp delivered and read check colors.
+Maintainer: liamschwie
+Author: liamschwie
 Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Icon: https://raw.githubusercontent.com/liamschwie/TickTint/main/icon.png
+Homepage: https://github.com/liamschwie/TickTint

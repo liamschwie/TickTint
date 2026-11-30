@@ -1,17 +1,11 @@
-# Theos build artifacts
+# Theos
 .theos/
 packages/
-obj/
 
 # macOS
 .DS_Store
 
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-xcuserdata/
-
-# Local reverse-engineering notes
+# Project
 recon*.js
 run_recon*.py
 /com.liamschwie.ticktint.plist

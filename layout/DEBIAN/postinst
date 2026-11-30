@@ -2,7 +2,12 @@
 
 # The Settings pane runs as mobile and writes this file in place;
 # WhatsApp reads it at launch.
-prefs="${DPKG_ROOT:-}/var/jb/Library/Preferences/com.liamschwie.ticktint.plist"
+# Jailbreak root: /var/jb on rootless, empty on rootful. dpkg runs this script from <root>/var/lib/dpkg/.
+case "$0" in
+    */var/lib/dpkg/*) jbroot=${0%/var/lib/dpkg/*} ;;
+    *) exit 0 ;;
+esac
+prefs="$jbroot/Library/Preferences/com.liamschwie.ticktint.plist"
 saved="${DPKG_ROOT:-}/var/mobile/Library/Preferences/com.liamschwie.ticktint.plist"
 
 if [ -d "$(dirname "$prefs")" ]; then
